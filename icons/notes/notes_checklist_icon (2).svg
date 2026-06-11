@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <title>Notes checklist icon centered</title>
+  <desc>Two-line checklist icon centered inside a 256x256 viewBox.</desc>
+
+  <defs>
+    <mask id="checkCutoutMask" maskUnits="userSpaceOnUse" x="30" y="54" width="64" height="64">
+      <rect x="30" y="54" width="64" height="64" fill="white"/>
+      <path d="M44 86 L56 98 L80 74" stroke="black" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </mask>
+  </defs>
+
+  <circle cx="62" cy="86" r="24" fill="#111111" mask="url(#checkCutoutMask)"/>
+  <path d="M116 86H218" stroke="#111111" stroke-width="10" stroke-linecap="round"/>
+
+  <circle cx="62" cy="174" r="24" stroke="#111111" stroke-width="8" fill="none"/>
+  <path d="M116 174H218" stroke="#111111" stroke-width="10" stroke-linecap="round"/>
+</svg>
